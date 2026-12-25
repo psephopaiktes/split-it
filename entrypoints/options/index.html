@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>Split-it</title>
+  </head>
+  <body>
+    <main>
+      <h1><img src="/icons/48.png" alt="" width="28" height="28" />Split-it</h1>
+      <form>
+        <fieldset disabled>
+          <legend data-message="layout"></legend>
+          <div class="choice">
+            <label>
+              <input type="radio" name="mode" value="fixed" checked />
+              <span class="preview fixed" aria-hidden="true"></span>
+              <span>
+                <strong id="fixedLabel" data-message="fixedWidth">Set the right window width</strong>
+                <small id="hint" data-message="fixedHint"></small>
+              </span>
+            </label>
+            <label class="size">
+              <input id="width" type="number" required step="1" aria-labelledby="fixedLabel" aria-describedby="hint" />
+              px
+            </label>
+          </div>
+          <div class="choice">
+            <label>
+              <input type="radio" name="mode" value="window" />
+              <span class="preview" aria-hidden="true"></span>
+              <span>
+                <strong data-message="halfWindow">Split the current window in half</strong>
+                <small data-message="windowHint"></small>
+              </span>
+            </label>
+          </div>
+          <div class="choice">
+            <label>
+              <input type="radio" name="mode" value="screen" />
+              <span class="preview screen" aria-hidden="true"></span>
+              <span>
+                <strong data-message="halfScreen">Split the screen in half</strong>
+                <small data-message="screenHint"></small>
+              </span>
+            </label>
+          </div>
+          <footer>
+            <button id="reset" type="button" data-message="defaults"></button>
+            <button type="submit" data-message="save"></button>
+          </footer>
+        </fieldset>
+        <p role="status"></p>
+      </form>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

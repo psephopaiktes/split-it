@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 16 16">
+  <defs>
+    <path id="windows" fill-rule="evenodd" d="
+      M2.5 3H9v10H2.5A1.5 1.5 0 0 1 1 11.5v-7A1.5 1.5 0 0 1 2.5 3Z
+      M3 5v6h4V5Z
+      M11 3h2.5A1.5 1.5 0 0 1 15 4.5v7A1.5 1.5 0 0 1 13.5 13H11Z"/>
+  </defs>
+  <use href="#windows" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linejoin="round"/>
+  <use href="#windows" fill="#44474b"/>
+</svg>

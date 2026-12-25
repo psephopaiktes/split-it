@@ -1,0 +1,29 @@
+{
+  "name": "split-it",
+  "author": "Akira HIRATA",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "start": "wxt",
+    "biome": "biome check --write",
+    "dev": "wxt",
+    "build": "npm run biome && wxt build",
+    "zip": "npm run biome && wxt zip",
+    "test": "npm run build && node --test tests/*.mjs",
+    "check": "wxt prepare && npm run compile",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/chrome": "^0.3.10",
+    "@wxt-dev/auto-icons": "^1.1.2",
+    "typescript": "^7.1.2",
+    "web-ext": "^10.10.0",
+    "wxt": "^0.21.5"
+  }
+}

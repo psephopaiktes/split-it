@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Split-it"
+  },
+  "extDescription": {
+    "message": "将当前标签页移到右侧的新窗口。再次点击即可移回原位。"
+  },
+  "actionTitle": {
+    "message": "Split-it — 拆分或还原窗口"
+  },
+  "windowTooNarrow": {
+    "message": "请将窗口宽度调整至至少 700 像素。"
+  },
+  "splitFailed": {
+    "message": "无法拆分窗口。"
+  },
+  "layout": {
+    "message": "窗口布局"
+  },
+  "fixedWidth": {
+    "message": "指定右侧窗口宽度"
+  },
+  "fixedHint": {
+    "message": "至少 350 像素。Chrome 的最小宽度可能更大。"
+  },
+  "halfWindow": {
+    "message": "平分当前窗口"
+  },
+  "windowHint": {
+    "message": "在原窗口范围内左右平分。"
+  },
+  "halfScreen": {
+    "message": "平分屏幕"
+  },
+  "screenHint": {
+    "message": "使用当前屏幕的整个可用区域。需要访问显示器信息。"
+  },
+  "defaults": {
+    "message": "恢复默认值"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saved": {
+    "message": "已保存。下次拆分窗口时生效。"
+  },
+  "loadFailed": {
+    "message": "无法加载设置。请刷新页面。"
+  },
+  "saveFailed": {
+    "message": "无法保存设置。请重试。"
+  },
+  "displayUnavailable": {
+    "message": "无法获取屏幕尺寸。请在 Split-it 选项中允许访问显示器信息。"
+  },
+  "screenTooNarrow": {
+    "message": "屏幕可用宽度至少需要 700 像素。"
+  },
+  "insufficientSpace": {
+    "message": "空间不足，无法按 Chrome 的最小宽度并排显示两个窗口。请扩大拆分区域。"
+  }
+}

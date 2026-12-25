@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" font-family="Roboto, Arial, sans-serif">
+  <title>Split-it — Browse side by side with one click.</title>
+  <defs>
+    <path id="windows" fill-rule="evenodd" d="
+      M2.5 3H9v10H2.5A1.5 1.5 0 0 1 1 11.5v-7A1.5 1.5 0 0 1 2.5 3Z
+      M3 5v6h4V5Z
+      M11 3h2.5A1.5 1.5 0 0 1 15 4.5v7A1.5 1.5 0 0 1 13.5 13H11Z"/>
+    <g id="buttons">
+      <path fill="none" stroke="#9bb4eb" stroke-width="3" d="m0-16 5 11 11.5 1.2-8.8 8L10 16 0 10l-10 6 2.3-11.8-8.8-8L-5-5Z"/>
+      <use href="#windows" transform="translate(68 -24) scale(3)" fill="#3367d6"/>
+      <path transform="translate(148 -24) scale(2.32)" fill="#c2d2f5" d="M2 3h6V1.5a2.5 2.5 0 0 1 5 0V3h6v6h1.5a2.5 2.5 0 0 1 0 5H19v6h-6v-1.5a2.5 2.5 0 0 0-5 0V20H2v-6h1.5a2.5 2.5 0 0 0 0-5H2Z"/>
+    </g>
+    <linearGradient id="shadow">
+      <stop stop-opacity="0"/>
+      <stop offset="1" stop-opacity=".16"/>
+    </linearGradient>
+    <clipPath id="map"><rect width="480" height="192"/></clipPath>
+    <g id="pin">
+      <path stroke="#fff" stroke-width="2" d="M0 0C-4-7-17-17-17-30a17 17 0 1 1 34 0C17-17 4-7 0 0Z"/>
+      <circle cy="-30" r="6" fill="#fff"/>
+    </g>
+  </defs>
+
+  <rect width="1400" height="560" fill="#fff"/>
+  <rect x="-60" y="16" width="768" height="64" rx="32" fill="#e0e8f9"/>
+  <text x="24" y="60" font-size="34" font-weight="500" fill="#9bb4eb">example.com</text>
+  <use href="#buttons" x="668" y="48"/>
+  <rect y="96" width="900" height="464" fill="#3367d6"/>
+  <g fill="#fff">
+    <use href="#windows" transform="translate(235 224) scale(6.5)"/>
+    <text x="354" y="305" font-weight="850" font-size="88" letter-spacing="4.5">Split-it</text>
+    <text x="450" y="394" text-anchor="middle" font-weight="300" font-size="32" letter-spacing="1.4">Browse side by side with one click.</text>
+  </g>
+
+  <rect x="872" width="28" height="560" fill="url(#shadow)"/>
+  <g transform="translate(900)">
+    <rect x="20" y="16" width="288" height="64" rx="32" fill="#e0e8f9"/>
+    <text x="44" y="60" font-size="34" font-weight="500" fill="#9bb4eb">example.org</text>
+    <use href="#buttons" x="268" y="48"/>
+    <g transform="translate(0 96) scale(1.041667 1)" clip-path="url(#map)">
+      <rect width="480" height="192" fill="#f1f3f4"/>
+      <path fill="#c5e9d0" d="M0 0h126L74 66 38 63 0 85ZM480 61l-66-14-42 33-6 48-48 22-17 42h179ZM105 123h65v42h-65zM203 0h44v48h-44z"/>
+      <g fill="none" stroke="#fff" stroke-width="6">
+        <path d="M68 0v200M105 0v200M138 0v123M170 0v200M202 0v200M244 0v200M279 0v200M341 0v124M0 22h200M244 22h250M0 50h380M0 91h366M0 123h366M0 165h339"/>
+        <path d="m-10 100 118-112M460-22 335 107l-12 42-58 57M476 85l-75 70-8 44"/>
+      </g>
+      <path fill="none" stroke="#a8d4ff" stroke-width="15" d="M319-30c-10 60-22 81-13 129s-37 91-1 132"/>
+      <path fill="none" stroke="#fff" stroke-width="11" d="M-5 91h365l38-17 91 14M170 0v200"/>
+      <use href="#pin" fill="#4285f4" x="106" y="119"/>
+      <use href="#pin" fill="#ea4335" x="250" y="78"/>
+      <use href="#pin" fill="#16a05d" x="386" y="153"/>
+    </g>
+    <text x="36" y="343" font-size="28" font-weight="700" fill="#202124">Kyoto, Japan</text>
+    <g font-size="22" fill="#3c4043">
+      <circle cx="48" cy="391" r="9" fill="#4285f4"/>
+      <text x="76" y="399">Nijō Castle</text>
+      <circle cx="48" cy="457" r="9" fill="#ea4335"/>
+      <text x="76" y="465">Kyoto Imperial Palace</text>
+      <circle cx="48" cy="523" r="9" fill="#16a05d"/>
+      <text x="76" y="531">Kiyomizu-dera</text>
+    </g>
+  </g>
+</svg>

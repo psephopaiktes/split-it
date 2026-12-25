@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Split-it"
+  },
+  "extDescription": {
+    "message": "開いているタブを右側のウィンドウに移動します。もう一度クリックすると元に戻ります。"
+  },
+  "actionTitle": {
+    "message": "Split-it — ウィンドウを分割・復元"
+  },
+  "windowTooNarrow": {
+    "message": "ウィンドウの幅を700px以上に広げてください。"
+  },
+  "splitFailed": {
+    "message": "ウィンドウを分割できませんでした。"
+  },
+  "layout": {
+    "message": "ウィンドウの分割"
+  },
+  "fixedWidth": {
+    "message": "右側の幅を指定"
+  },
+  "fixedHint": {
+    "message": "350px以上。Chromeの最小幅に合わせて調整します。"
+  },
+  "halfWindow": {
+    "message": "今のウィンドウを等分"
+  },
+  "windowHint": {
+    "message": "元のウィンドウの範囲内で左右に並べます。"
+  },
+  "halfScreen": {
+    "message": "画面を等分"
+  },
+  "screenHint": {
+    "message": "画面の作業領域全体を使います。画面情報の取得が必要です。"
+  },
+  "defaults": {
+    "message": "初期値に戻す"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saved": {
+    "message": "保存しました。次の分割から反映されます。"
+  },
+  "loadFailed": {
+    "message": "設定を読み込めませんでした。ページを再読み込みしてください。"
+  },
+  "saveFailed": {
+    "message": "設定を保存できませんでした。もう一度お試しください。"
+  },
+  "displayUnavailable": {
+    "message": "画面のサイズを取得できません。オプションでディスプレイ情報へのアクセスを許可してください。"
+  },
+  "screenTooNarrow": {
+    "message": "画面の作業領域の幅が700px未満です。"
+  },
+  "insufficientSpace": {
+    "message": "Chromeの最小幅で2つのウィンドウを並べられません。分割する範囲を広げてください。"
+  }
+}

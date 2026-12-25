@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Split-it"
+  },
+  "extDescription": {
+    "message": "Move the current tab to a window on the right. Click again to put it back."
+  },
+  "actionTitle": {
+    "message": "Split-it — Split or restore the window"
+  },
+  "windowTooNarrow": {
+    "message": "Make the window at least 700 pixels wide."
+  },
+  "splitFailed": {
+    "message": "Couldn’t split the window."
+  },
+  "layout": {
+    "message": "Window layout"
+  },
+  "fixedWidth": {
+    "message": "Set the right window width"
+  },
+  "fixedHint": {
+    "message": "At least 350 px. Chrome may enforce a larger minimum."
+  },
+  "halfWindow": {
+    "message": "Split the current window in half"
+  },
+  "windowHint": {
+    "message": "Keep both windows within the original window’s edges."
+  },
+  "halfScreen": {
+    "message": "Split the screen in half"
+  },
+  "screenHint": {
+    "message": "Use the available space on the current display. Requires access to display information."
+  },
+  "defaults": {
+    "message": "Restore defaults"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saved": {
+    "message": "Saved. Changes apply the next time you split a window."
+  },
+  "loadFailed": {
+    "message": "Couldn’t load settings. Reload this page."
+  },
+  "saveFailed": {
+    "message": "Couldn’t save settings. Try again."
+  },
+  "displayUnavailable": {
+    "message": "Can’t read the screen size. Allow access to display information in Split-it options."
+  },
+  "screenTooNarrow": {
+    "message": "The screen needs at least 700 pixels of usable width."
+  },
+  "insufficientSpace": {
+    "message": "There’s not enough room for two windows at Chrome’s minimum width. Try a wider layout."
+  }
+}

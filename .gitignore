@@ -1,0 +1,9 @@
+node_modules/
+.output/
+.wxt/
+.DS_Store
+chrome-mv3/
+*.log
+web-ext.config.ts
+.env.submit
+.env.submit.*

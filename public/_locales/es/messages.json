@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Split-it"
+  },
+  "extDescription": {
+    "message": "Mueve la pestaña actual a una ventana a la derecha. Haz clic de nuevo para devolverla a su sitio."
+  },
+  "actionTitle": {
+    "message": "Split-it — Dividir o restaurar la ventana"
+  },
+  "windowTooNarrow": {
+    "message": "Amplía la ventana hasta que tenga al menos 700 píxeles de ancho."
+  },
+  "splitFailed": {
+    "message": "No se pudo dividir la ventana."
+  },
+  "layout": {
+    "message": "Distribución de ventanas"
+  },
+  "fixedWidth": {
+    "message": "Ancho de la ventana derecha"
+  },
+  "fixedHint": {
+    "message": "Al menos 350 px. Chrome puede exigir un ancho mínimo mayor."
+  },
+  "halfWindow": {
+    "message": "Dividir la ventana actual en dos"
+  },
+  "windowHint": {
+    "message": "Las dos ventanas ocupan el espacio de la ventana original."
+  },
+  "halfScreen": {
+    "message": "Dividir la pantalla en dos"
+  },
+  "screenHint": {
+    "message": "Usa toda el área de trabajo de la pantalla actual. Requiere acceso a la información de las pantallas."
+  },
+  "defaults": {
+    "message": "Restablecer valores"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "saved": {
+    "message": "Se aplicará el cambio la próxima vez que dividas una ventana."
+  },
+  "loadFailed": {
+    "message": "No se pudo cargar la configuración. Vuelve a cargar la página."
+  },
+  "saveFailed": {
+    "message": "No se pudieron guardar los cambios. Inténtalo de nuevo."
+  },
+  "displayUnavailable": {
+    "message": "No se pudo obtener el tamaño de la pantalla. Permite el acceso a la información de las pantallas en las opciones de Split-it."
+  },
+  "screenTooNarrow": {
+    "message": "La pantalla necesita al menos 700 píxeles de ancho útil."
+  },
+  "insufficientSpace": {
+    "message": "No caben dos ventanas con el ancho mínimo de Chrome. Prueba con un área más ancha."
+  }
+}
